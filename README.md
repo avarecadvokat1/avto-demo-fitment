@@ -1,6 +1,6 @@
 # AVTO Demo Fitment
 
-**Version 0.1.0 · DEMO — NOT FOR REPAIR.**
+**Version 0.1.1-rc.1 · DEMO — NOT FOR REPAIR.**
 
 A small, dependency-free example of deterministic compatibility-rule evaluation
 for fictional automotive parts. It demonstrates how explicit inclusion,
@@ -13,7 +13,9 @@ commercial fitment engine.
 
 ## Quick start
 
-Requirements: Node.js 22 or newer and npm. Tested on Node.js 24.24.0, npm 11.21.3.
+Requirements: a current patched stable Node.js 24 release, at least 24.24.0 (but below 25), and npm. Tested on Node.js 24.24.0, npm 11.21.3.
+The npm engine restriction and module import guard reject unsupported runtimes.
+Keep Node.js updated with current security releases; this version floor is not a permanent guarantee of safety.
 No account, API key, installation or internet connection is necessary.
 
 ```sh
@@ -85,5 +87,6 @@ No UI, hosting or remote CI is included.
 
 See SECURITY.md for the threat model and CONTRIBUTING.md for contribution
 guidelines. See LICENSE for the intended MIT license terms for this module.
-This version is staged for review and has not been publicly released. The
-package remains private for npm publication.
+This release candidate is local and staged for review, not a public release.
+The package remains private for npm publication. See CHANGELOG.md for the
+changes and SECURITY.md for reporting guidance.

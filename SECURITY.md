@@ -1,8 +1,20 @@
 # Security policy
 
-Do not post suspected vulnerabilities publicly or include real vehicle or
-customer data. Use a private project-owner contact if available. A dedicated
-security reporting channel has not yet been established and is a release gate.
+## Supported versions and reporting
+
+Only the current reviewed release candidate, 0.1.1-rc.1, is in scope. Use a
+current patched stable Node.js 24 release, at least 24.24.0 and below 25.
+Do not post suspected vulnerabilities publicly, send secrets, or include real
+vehicle or customer data. A report should contain a synthetic minimal
+reproduction, affected version and impact.
+
+The repository is currently private. After an explicitly authorized public
+release, the maintainer should enable GitHub Private vulnerability reporting
+on the repository and verify the private reporting form is available. If it is
+not available, do not send sensitive details in public issues; request a
+private reporting channel without including vulnerability details.
+The owner must confirm the reporting contact and channel activation before
+public release. No personal email address is published here.
 
 ## Trust boundaries and controls
 

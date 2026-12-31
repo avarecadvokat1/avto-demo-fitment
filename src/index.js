@@ -2,6 +2,11 @@
  * Isolated OSS-03 demonstration of evidence-based fitment decisions.
  * No I/O, no genuine vehicle data, no production compatibility assertion.
  */
+import { versions } from 'node:process';
+import { assertSupportedNodeVersion } from './runtime.js';
+
+assertSupportedNodeVersion(versions.node);
+
 export const LIMITS = Object.freeze({maxChars: 65_536, maxRules: 256, maxDepth: 16});
 const base = {mode:'demo', notForRepair:true};
 const fail = code => ({ok:false,...base,code});

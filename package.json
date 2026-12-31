@@ -1,0 +1,16 @@
+{
+  "name": "avto-demo-fitment",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/run.js"
+  },
+  "description": "Synthetic fitment rule evaluator \u2014 DEMO only, not for repair."
+}

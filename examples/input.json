@@ -1,0 +1,21 @@
+{
+  "mode": "demo",
+  "dataset": "DEMO-DATASET-EXAMPLE",
+  "partId": "DEMO-PART-A",
+  "vehicle": {
+    "model": "DEMO-MODEL-A",
+    "year": 2022,
+    "engine": "DEMO-ENGINE-A"
+  },
+  "rules": [
+    {
+      "id": "DEMO-RULE-A",
+      "effect": "include",
+      "partId": "DEMO-PART-A",
+      "model": "DEMO-MODEL-A",
+      "startYear": 2020,
+      "endYear": 2024,
+      "engine": "DEMO-ENGINE-A"
+    }
+  ]
+}
